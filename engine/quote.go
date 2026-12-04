@@ -13,7 +13,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/graph/storage"
+	"lux.network/graph/storage"
 	"golang.org/x/crypto/sha3"
 )
 

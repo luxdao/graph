@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/luxfi/graph/storage"
+	"lux.network/graph/storage"
 )
 
 // A swap must be COUNTED, not merely stored. The indexer recorded every swap via

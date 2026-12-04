@@ -11,7 +11,7 @@ import (
 	"sync/atomic"
 	"testing"
 
-	"github.com/luxfi/graph/storage"
+	"lux.network/graph/storage"
 )
 
 // TestDecodeERC20String covers both on-wire shapes plus the malformed/empty

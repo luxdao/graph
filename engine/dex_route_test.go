@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/luxfi/graph/storage"
+	"lux.network/graph/storage"
 )
 
 // dex_route_test.go is the end-to-end proof for the exchange-api FIX D routing: the

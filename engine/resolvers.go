@@ -4,7 +4,7 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/luxfi/graph/storage"
+	"lux.network/graph/storage"
 )
 
 // Core blockchain resolvers — always registered.

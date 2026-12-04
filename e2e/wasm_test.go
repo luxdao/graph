@@ -7,7 +7,7 @@ import (
 	"os"
 	"testing"
 
-	"github.com/luxfi/graph/wasm"
+	"lux.network/graph/wasm"
 )
 
 // Test WASM subgraph loading from actual compiled subgraph build dirs.

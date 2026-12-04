@@ -17,7 +17,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/graph/storage"
+	"lux.network/graph/storage"
 )
 
 // Status reports indexer progress.

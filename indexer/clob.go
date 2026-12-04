@@ -5,7 +5,7 @@
 // trading engine, however, IS the D-Chain (dexvm): a trade is a consensus state
 // transition matched at Block.Verify, not an EVM event. Its committed state is
 // served by the read RPC at /v1/chain/D/dex/dex_get_{markets,trades,orders,book}
-// (GET, self-describing JSON; see luxfi/dex pkg/dchain/read.go). Nothing on the
+// (GET, self-describing JSON; see lux.network/dex pkg/dchain/read.go). Nothing on the
 // EVM side carries those fills, so without this source the dex subgraph stays
 // empty on a native-DEX deployment.
 //
@@ -35,7 +35,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/luxfi/graph/storage"
+	"lux.network/graph/storage"
 )
 
 // clobPollInterval is how often the CLOB source re-reads the D-Chain committed
@@ -134,7 +134,7 @@ func (c *CLOBSource) poll(ctx context.Context) error {
 	return nil
 }
 
-// ── wire types (mirror luxfi/dex pkg/dchain/read.go response bodies) ──────────
+// ── wire types (mirror lux.network/dex pkg/dchain/read.go response bodies) ──────────
 
 type clobHead struct {
 	Height       uint64 `json:"height"`

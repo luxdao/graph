@@ -6,7 +6,7 @@ import (
 	"strconv"
 	"testing"
 
-	"github.com/luxfi/graph/storage"
+	"lux.network/graph/storage"
 )
 
 // A price this pass computes must reach the WIRE, not just the arithmetic.

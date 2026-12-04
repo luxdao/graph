@@ -44,7 +44,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/luxfi/graph/storage"
+	"lux.network/graph/storage"
 )
 
 // valuationInterval is how often the derived USD aggregates are recomputed.

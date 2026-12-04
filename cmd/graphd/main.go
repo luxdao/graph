@@ -28,9 +28,9 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/luxfi/graph/engine"
-	"github.com/luxfi/graph/indexer"
-	"github.com/luxfi/graph/storage"
+	"lux.network/graph/engine"
+	"lux.network/graph/indexer"
+	"lux.network/graph/storage"
 )
 
 var version = "dev"

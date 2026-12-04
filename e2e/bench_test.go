@@ -9,8 +9,8 @@ import (
 	"sync/atomic"
 	"testing"
 
-	"github.com/luxfi/graph/engine"
-	"github.com/luxfi/graph/storage"
+	"lux.network/graph/engine"
+	"lux.network/graph/storage"
 )
 
 // ---------------------------------------------------------------------------

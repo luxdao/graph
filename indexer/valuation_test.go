@@ -13,7 +13,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/luxfi/graph/storage"
+	"lux.network/graph/storage"
 )
 
 // balanceRPC stands in for the chain: it answers `balanceOf(pool)` from a

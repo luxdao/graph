@@ -13,8 +13,8 @@ package e2e
 import (
 	"testing"
 
-	"github.com/luxfi/graph/engine"
-	"github.com/luxfi/graph/storage"
+	"lux.network/graph/engine"
+	"lux.network/graph/storage"
 )
 
 // TestUniswapFactoriesAlias proves the uniswap-v2 spelling resolves to the same

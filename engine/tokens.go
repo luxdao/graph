@@ -13,7 +13,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/luxfi/graph/storage"
+	"lux.network/graph/storage"
 )
 
 // The list of tokens a person can pick in the swap form.

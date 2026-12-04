@@ -1,7 +1,7 @@
 # graph
 
-**Org:** luxfi  ·  **Ecosystem:** lux  ·  **Path:** `/Users/a/work/lux/luxfi/graph`
-**Origin:** https://github.com/luxfi/graph.git
+**Org:** luxfi  ·  **Ecosystem:** lux  ·  **Path:** `/work/lux/graph`
+**Origin:** https://github.com/luxdao/graph.git
 
 ## Discovery
 
@@ -162,7 +162,7 @@ The `dex` subgraph (markets/fills/orders/orderbook) can be fed from either or bo
    `Block.Verify`, NOT an EVM event, so it NEVER appears on the EVM RPC. `CLOBSource`
    (`indexer/clob.go`) polls the committed-state read RPC
    `…/v1/chain/<D>/dex/clob_get_{markets,trades,orders}` (GET/JSON, READ-ONLY, zero
-   consensus impact — see `luxfi/dex pkg/dchain/read.go`) and writes the SAME
+   consensus impact — see `lux.network/dex pkg/dchain/read.go`) and writes the SAME
    Market/Fill/Order entities the resolvers serve. Enabled by `Config.DexRPC` (graph)
    / `dex_rpc:` per-chain (explorer `chains.yaml`); empty = source 1 only.
 
@@ -196,7 +196,7 @@ Markets serve on the same host under distinct slugs (`.../cchain/amm/graphql`,
   `PoolManager` (0x9999) — `!isPoolManager(l.Address)` returns early. This is the
   anti-spoof control; keep it.
 - **Topic0 hashes** (`indexer/events.go`) are keccak256 of the EXACT signatures the
-  `luxfi/precompile` emits (see `~/work/lux/precompile/dex/events.go`). The Lux `Swap`
+  `lux.network/precompile` emits (see `~/work/lux/precompile/dex/events.go`). The Lux `Swap`
   carries a trailing `uint24 fee` — NOT the upstream Uniswap-v4 signature. `DEXFill` =
   `keccak256("DEXFill(bytes32,address,uint256,uint256)")`. If you change a signature in
   the precompile, recompute the hash here or it matches nothing.
@@ -205,15 +205,15 @@ Markets serve on the same host under distinct slugs (`.../cchain/amm/graphql`,
 
 ## Deployment topology — TWO exchange-api images (do not conflate)
 
-- **`ghcr.io/luxfi/graph`** (this repo, `Dockerfile` → `graphd`) backs the explorer.
+- **`oci.hanzo.ai/luxdao/graph`** (this repo, `Dockerfile` → `graphd`) backs the explorer.
   Built by `.github/workflows/docker.yml` on `v*` tags, self-hosted ARC pool.
-- **`ghcr.io/luxfi/exchange-api`** has TWO independent source/version lines:
-  - **`v2.2.x`** ← repo `luxfi/exchange-api` (TypeScript, `/v1/graphql` with amm/dex
+- **`oci.hanzo.ai/luxdao/exchange-api`** has TWO independent source/version lines:
+  - **`v2.2.x`** ← repo `lux.network/exchange-api` (TypeScript, `/v1/graphql` with amm/dex
     routing + `DEX_SUBGRAPH_URL`). Deployed in **lux-explorer**. This is the markets API.
-  - **`v5.x`** ← repo `luxfi/exchange` `Dockerfile.api` (`server.js`, REST
+  - **`v5.x`** ← repo `lux.network/exchange` `Dockerfile.api` (`server.js`, REST
     `/v1/tokens|pools|trades|price` + `/subgraph/*`). Deployed in **lux-ns**.
   These are NOT the same codebase. A change to one does not reach the other's image.
 
 ## Sibling repos
 
-See the org-level `LLM.md` at `/Users/a/work/lux/luxfi/LLM.md` for the full inventory of sibling repos and inter-repo dependencies.
+See the org-level `LLM.md` at `/work/lux/LLM.md` for the full inventory of sibling repos and inter-repo dependencies.

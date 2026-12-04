@@ -5,8 +5,8 @@ package e2e
 import (
 	"testing"
 
-	"github.com/luxfi/graph/engine"
-	"github.com/luxfi/graph/storage"
+	"lux.network/graph/engine"
+	"lux.network/graph/storage"
 )
 
 // Test all chain schemas load and resolve without errors.

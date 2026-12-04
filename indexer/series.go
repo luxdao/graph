@@ -33,8 +33,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/luxfi/graph/engine"
-	"github.com/luxfi/graph/storage"
+	"lux.network/graph/engine"
+	"lux.network/graph/storage"
 )
 
 // trade is one stored swap, valued at the pass's prices. Amounts are absolute

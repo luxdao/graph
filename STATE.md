@@ -91,11 +91,11 @@ network identifier in the hosted graph node), not the Liquidity company.
 ## Build status
 
 Build verification deferred this sweep due to a pre-existing `go.sum`
-checksum mismatch on `github.com/luxfi/consensus@v1.22.70` and
+checksum mismatch on `lux.network/consensus@v1.22.70` and
 `github.com/hanzoai/replicate@v0.6.0` — the mismatch lives in transitive
 deps and is unrelated to the resolver edits in this branch (the securities
 and fhe packages only import `context`, `fmt`,
-`github.com/luxfi/graph/storage`). `gofmt` is clean on both edited files.
+`lux.network/graph/storage`). `gofmt` is clean on both edited files.
 
 To repair the build locally:
 
@@ -109,10 +109,10 @@ Then `make build` should produce `bin/graph`.
 
 The `graph` binary deploys via the canonical docker-build reusable workflow on
 tag push (`ci/canonical-docker-build` branch on `main` history; image
-`ghcr.io/luxfi/graph:<semver>`). No deploy keys for The Graph hosted service
+`oci.hanzo.ai/luxdao/graph:<semver>`). No deploy keys for The Graph hosted service
 are wired into this repo — the sibling subgraph repos handle hosted-service
 deploys via their own `package.json` `deploy` script and require an env-side
-`GRAPH_DEPLOY_KEY` to run `graph deploy --product hosted-service luxfi/<name>`.
+`GRAPH_DEPLOY_KEY` to run `graph deploy --product hosted-service lux.network/<name>`.
 
 ## Follow-on work
 

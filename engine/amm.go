@@ -4,7 +4,7 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/luxfi/graph/storage"
+	"lux.network/graph/storage"
 )
 
 // AMM resolvers — Uniswap v2/v3 subgraph compatible.

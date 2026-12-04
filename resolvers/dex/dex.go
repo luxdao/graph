@@ -10,7 +10,7 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/luxfi/graph/storage"
+	"lux.network/graph/storage"
 )
 
 // ResolverFunc matches engine.ResolverFunc.

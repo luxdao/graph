@@ -19,8 +19,8 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/luxfi/graph/engine"
-	"github.com/luxfi/graph/storage"
+	"lux.network/graph/engine"
+	"lux.network/graph/storage"
 )
 
 // setupTestEngine creates an engine with seeded test data.

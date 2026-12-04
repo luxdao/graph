@@ -12,7 +12,7 @@ import (
 )
 
 // clobStub is an in-process D-Chain read-RPC double serving the exact JSON shapes
-// of luxfi/dex pkg/dchain/read.go (captured live from devnet). It lets the CLOB
+// of lux.network/dex pkg/dchain/read.go (captured live from devnet). It lets the CLOB
 // source be driven deterministically with no node. Trades are served filtered by
 // the `since` cursor so the incremental drain is exercised honestly.
 type clobStub struct {

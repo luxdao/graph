@@ -1,11 +1,11 @@
-module github.com/luxfi/graph
+module lux.network/graph
 
 go 1.27.1
 
 require (
 	github.com/hanzoai/csqlite v0.1.2
 	github.com/hanzoai/replicate v0.6.0
-	github.com/luxfi/age v1.4.0
+	lux.network/age v1.6.1
 	golang.org/x/crypto v0.54.0
 	gopkg.in/yaml.v3 v3.0.1
 )

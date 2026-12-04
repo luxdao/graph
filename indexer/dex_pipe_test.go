@@ -10,9 +10,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/graph/engine"
-	"github.com/luxfi/graph/indexer"
-	"github.com/luxfi/graph/storage"
+	"lux.network/graph/engine"
+	"lux.network/graph/indexer"
+	"lux.network/graph/storage"
 )
 
 // One DEXFill log on the chain must become one fill on the GraphQL wire.

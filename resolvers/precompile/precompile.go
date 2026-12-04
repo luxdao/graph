@@ -25,7 +25,7 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/luxfi/graph/storage"
+	"lux.network/graph/storage"
 )
 
 type ResolverFunc = func(context.Context, *storage.Store, map[string]interface{}) (interface{}, error)

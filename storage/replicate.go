@@ -10,7 +10,7 @@ import (
 	"time"
 
 	"github.com/hanzoai/replicate"
-	"github.com/luxfi/age"
+	"lux.network/age"
 )
 
 // StartReplicate streams SQLite WAL changes to S3 with PQ encryption.
@@ -56,7 +56,7 @@ func StartReplicate(dbPath string) func() {
 		}
 	}
 
-	// PQ encryption: ML-KEM-768 + X25519 hybrid via luxfi/age
+	// PQ encryption: ML-KEM-768 + X25519 hybrid via lux.network/age
 	if recipientStr := os.Getenv("REPLICATE_AGE_RECIPIENT"); recipientStr != "" {
 		if rcs, err := age.ParseRecipients(strings.NewReader(recipientStr)); err == nil {
 			replica.AgeRecipients = rcs

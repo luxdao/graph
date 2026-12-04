@@ -6,7 +6,7 @@ import (
 	"math/big"
 	"strings"
 
-	"github.com/luxfi/graph/storage"
+	"lux.network/graph/storage"
 )
 
 // ERC20 metadata selectors (first 4 bytes of keccak256 of the signature).
